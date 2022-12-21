@@ -1,1 +1,0 @@
-[https://docs.google.com/spreadsheets/u/0/d/1GsC4_dUkhgCLufNJUxwIk0J8DrOWquZF/edit?usp=sheets_home&ths=true&rtpof=true](https://docs.google.com/spreadsheets/u/0/d/1GsC4_dUkhgCLufNJUxwIk0J8DrOWquZF/edit?usp=sheets_home&ths=true&rtpof=true)
